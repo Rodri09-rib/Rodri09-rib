@@ -11,7 +11,7 @@
 
 Engenheiro de software e IA em formação, movido pelo prazer de aprender e de construir coisas que funcionam.
 
-Iniciei em junho de 2026 a graduação em Análise e Desenvolvimento de Sistemas pela Faculdade GRAN. Minha prática é concentrada em Java, Spring Boot, APIs REST, PostgreSQL e Angular, com projetos próprios publicados no GitHub.
+Minha prática é concentrada no ecossistema Java, Spring Boot, APIs REST, PostgreSQL e Angular + IA, com projetos próprios publicados no GitHub.
 
 Utilizo projetos próprios para praticar arquitetura em camadas, integração backend/frontend, persistência de dados e qualidade de código. Cada repositório documenta decisões técnicas, funcionamento e limitações conhecidas.
 
