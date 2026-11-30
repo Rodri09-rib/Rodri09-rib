@@ -1,23 +1,30 @@
-
-
 <h1 align="center">Rodrigo Ribeiro</h1>
 <p align="center">
-  <strong><code>Desenvolvedor Fullstack Java / Angular</code></strong>
+  <strong><code>Estudante de engenharia de software + IA </code></strong>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Rodri09-rib&label=Profile%20Views&color=0e75b6&style=flat" alt="Visualizações do Perfil" />
 </p>
 
-<p align="center">
-  Me chamo Rodrigo Ribeiro Ferreira, tenho 26 anos e estou cursando Análise e Desenvolvimento de Sistemas.<br>
-  Compartilho meu conhecimento, trajetória e projetos através das minhas redes e do meu portfólio.
-</p>
+### 👨‍💻 Sobre mim
+
+Engenheiro de software e IA em formação, movido pelo prazer de aprender e de construir coisas que funcionam.
+
+Iniciei em junho de 2026 a graduação em Análise e Desenvolvimento de Sistemas pela Faculdade GRAN. Minha prática é concentrada em Java, Spring Boot, APIs REST, PostgreSQL e Angular, com projetos próprios publicados no GitHub.
+
+Utilizo projetos próprios para praticar arquitetura em camadas, integração backend/frontend, persistência de dados e qualidade de código. Cada repositório documenta decisões técnicas, funcionamento e limitações conhecidas.
+
+Também estudo os requisitos de empresas, aprofundando meus conhecimentos, arquitetura, testes, observabilidade e integração responsável de modelos em aplicações reais.
+
+Busco estágio ou uma primeira oportunidade para aplicar os conhecimentos em projetos reais, colaborar com uma equipe e evoluir com feedback técnico.
+
+---
 
 ### 🌐 Conecte-se comigo:
 <p align="left">
-  <a href="https://mysite-kappa-gilt.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Website-RodriLab-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="RodriLab Website"/>
+  <a href="https://www.devboo.com.br" target="_blank">
+    <img src="https://img.shields.io/badge/Website-2E2E2E?style=for-the-badge" alt="Website"/>
   </a>
   <a href="https://www.linkedin.com/in/rodrigo-ribeiro-abbb713aa" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -50,6 +57,7 @@
 - **[Cuidar](https://github.com/Rodri09-rib/CuidarSystem)** - *Cuidar é um projeto monolito, de um sistema para equipes de enfermagem, gerenciamento de evoluções, e cuidados de enfermagem. Angular e springBoot! Em desenvolvimento.*
 
 ---
+
 ### 📊 Estatísticas e Consistência
 
 <p align="center">
