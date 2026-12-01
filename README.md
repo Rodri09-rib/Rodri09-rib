@@ -9,15 +9,13 @@
 
 ### 👨‍💻 Sobre mim
 
-Engenheiro de software e IA em formação, movido pelo prazer de aprender e de construir coisas que funcionam.
+Engenheiro de software com engenharia de IA aplicada, movido pelo prazer de aprender e de construir coisas que funcionam.
 
-Minha prática é concentrada no ecossistema Java, Spring Boot, APIs REST, PostgreSQL e Angular + IA, com projetos próprios publicados no GitHub.
+Em 2026 iniciei minha graduação em engenharia de software pela Faculdade GRAN. Minha prática é concentrada em Java, Spring Boot, APIs REST, PostgreSQL, Angular, com projetos próprios publicados no GitHub.
 
 Utilizo projetos próprios para praticar arquitetura em camadas, integração backend/frontend, persistência de dados e qualidade de código. Cada repositório documenta decisões técnicas, funcionamento e limitações conhecidas.
 
-Também estudo os requisitos de empresas, aprofundando meus conhecimentos, arquitetura, testes, observabilidade e integração responsável de modelos em aplicações reais.
-
-Busco estágio ou uma primeira oportunidade para aplicar os conhecimentos em projetos reais, colaborar com uma equipe e evoluir com feedback técnico.
+Também estudo Engenharia de IA, aprofundando requisitos, arquitetura, testes, observabilidade e integração responsável de modelos em aplicações reais.
 
 ---
 
