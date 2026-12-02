@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./02-anim-logo.gif" alt="Rodrigo Ribeiro - Logo animado" width="100%" />
+</p>
+
 <h1 align="center">Rodrigo Ribeiro</h1>
 <p align="center">
   <strong><code>Estudante de engenharia de software + IA </code></strong>
@@ -16,6 +20,8 @@ Em 2026 iniciei minha graduação em engenharia de software pela Faculdade GRAN.
 Utilizo projetos próprios para praticar arquitetura em camadas, integração backend/frontend, persistência de dados e qualidade de código. Cada repositório documenta decisões técnicas, funcionamento e limitações conhecidas.
 
 Também estudo Engenharia de IA, aprofundando requisitos, arquitetura, testes, observabilidade e integração responsável de modelos em aplicações reais.
+
+Acompanhe a minha evolução e meu portfólio também em: https://www.devboo.com.br
 
 ---
 
@@ -62,4 +68,12 @@ Também estudo Engenharia de IA, aprofundando requisitos, arquitetura, testes, o
   <img align="center" alt="GitHub Stats" height="180" src="https://github-readme-stats-omega-blush-91.vercel.app/api?username=Rodri09-rib&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" />
   <img align="center" alt="GitHub Streak" height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Rodri09-rib&theme=tokyonight&locale=pt_BR" />
   <img align="center" alt="Top Langs" height="180" src="https://github-readme-stats-omega-blush-91.vercel.app/api/top-langs/?username=Rodri09-rib&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" />
+</p>
+
+---
+
+<p align="center">
+  <a href="https://www.devboo.com.br" target="_blank">
+    <img src="./15-anim-pattern.jpg" alt="DevBoo Pattern" width="100%" />
+  </a>
 </p>
