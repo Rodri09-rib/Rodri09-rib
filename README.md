@@ -56,9 +56,9 @@ Acompanhe a minha evolução e meu portfólio também em: https://www.devboo.com
 
 ### 📂 Projetos em Destaque
 
-- **[Web services em Java](https://github.com/Rodri09-rib/Rodri09-rib-workshop-springboot4-jpa)** - *Este é um projeto de desenvolvimento de web services em Java utilizando o ecossistema Spring Boot, JPA e Hibernate, com o objetivo de construir o backend para um sistema de comércio eletrônico e gerenciamento de pedidos.*
+- **[SuperVisor](https://github.com/Rodri09-rib/SuperVisor)** - *O SuperVisor é uma plataforma web para a gestão, alocação e publicação de escalas/folgas/usuários de trabalho operacionais, desenhada para automatizar o planejamento de equipes e garantir o cumprimento de regras operacionais.*
 - **[My Bank](https://github.com/Rodri09-rib/My_Bank)** - *Este projeto consiste num sistema bancário didático desenvolvido 100% em Java puro, sem a utilização de frameworks ou bases de dados externas. O seu principal propósito é ensinar na prática os pilares da Orientação a Objetos, como o encapsulamento, a herança e o polimorfismo.*
-- **[Cuidar](https://github.com/Rodri09-rib/CuidarSystem)** - *Cuidar é um projeto monolito, de um sistema para equipes de enfermagem, gerenciamento de evoluções, e cuidados de enfermagem. Angular e springBoot! Em desenvolvimento.*
+- **[Cuidar](https://github.com/Rodri09-rib/CuidarSystem)** - *O CuidarSystem é uma aplicação de arquitetura monolítica desenvolvida para otimizar a rotina de equipes de enfermagem. A plataforma centraliza o gerenciamento de evoluções, a Sistematização da Assistência de Enfermagem e os cuidados assistenciais.*
 
 ---
 
