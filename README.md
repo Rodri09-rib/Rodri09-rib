@@ -74,6 +74,6 @@ Acompanhe a minha evolução e meu portfólio também em: https://www.devboo.com
 
 <p align="center">
   <a href="https://www.devboo.com.br" target="_blank">
-    <img src="./15-anim-pattern.gif" alt="DevBoo Pattern" width="100%" />
+    <img src="./15-anim-pattern.gif" alt="DevBoo Pattern" width="50%" />
   </a>
 </p>
