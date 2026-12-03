@@ -13,7 +13,7 @@
 
 ### 👨‍💻 Sobre mim
 
-Engenheiro de software com engenharia de IA aplicada, movido pelo prazer de aprender e de construir coisas que funcionam.
+Graduando em engenharia de software com engenharia de IA aplicada, movido pelo prazer de aprender e de construir coisas que funcionam.
 
 Em 2026 iniciei minha graduação em engenharia de software pela Faculdade GRAN. Minha prática é concentrada em Java, Spring Boot, APIs REST, PostgreSQL, Angular, com projetos próprios publicados no GitHub.
 
