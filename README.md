@@ -56,7 +56,6 @@ Acompanhe a minha evolução e meu portfólio também em: https://www.devboo.com
 
 ### 📂 Projetos em Destaque
 
-- **[SuperVisor](https://github.com/Rodri09-rib/SuperVisor)** - *O SuperVisor é uma plataforma web para a gestão, alocação e publicação de escalas/folgas/usuários de trabalho operacionais, desenhada para automatizar o planejamento de equipes e garantir o cumprimento de regras operacionais.*
 - **[My Bank](https://github.com/Rodri09-rib/My_Bank)** - *Este projeto consiste num sistema bancário didático desenvolvido 100% em Java puro, sem a utilização de frameworks ou bases de dados externas. O seu principal propósito é ensinar na prática os pilares da Orientação a Objetos, como o encapsulamento, a herança e o polimorfismo.*
 - **[Cuidar](https://github.com/Rodri09-rib/CuidarSystem)** - *O CuidarSystem é uma aplicação de arquitetura monolítica desenvolvida para otimizar a rotina de equipes de enfermagem. A plataforma centraliza o gerenciamento de evoluções, a Sistematização da Assistência de Enfermagem e os cuidados assistenciais.*
 
